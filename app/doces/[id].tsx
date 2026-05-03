@@ -1,11 +1,11 @@
 
 import {View,Text,Image,TouchableOpacity, StyleSheet} from 'react-native'
 import {useLocalSearchParams} from 'expo-router'
-import {sandubas} from '../../data/arrayProdutosHamburguer'
+import {doces} from '../../data/arrayProdutosDoces'
 
 export default function Id() {
 const {id} = useLocalSearchParams<{id:string}>()
-const produto = sandubas.find((p)=>p.id === Number(id))
+const produto = doces.find((p)=>p.id === Number(id))
 if(!produto) return <Text>Nao EXISTE ESSE PRODUTO</Text>
     return(
        <View style={styles.container}>

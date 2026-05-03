@@ -20,7 +20,7 @@ export default function PizzaCard({pizza}:Props){
 }
 const styles = StyleSheet.create({
     card:{
-     backgroundColor:"#f1f1f1",
+     backgroundColor:"#b0bfdc",
      borderRadius:16,
      marginHorizontal: 16,
      marginVertical:8,

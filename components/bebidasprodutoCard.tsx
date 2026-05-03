@@ -20,7 +20,7 @@ export default function BebidasCard({bebida}:Props){
 }
 const styles = StyleSheet.create({
     card:{
-     backgroundColor:"#1a17c4",
+     backgroundColor:"#7d7ca9",
      borderRadius:16,
      marginHorizontal: 16,
      marginVertical:8,
